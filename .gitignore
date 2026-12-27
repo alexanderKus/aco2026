@@ -1,3 +1,4 @@
 /inputs/*.txt
 /aoc2026
 *.svg
+.vscode/
