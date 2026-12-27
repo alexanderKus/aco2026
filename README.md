@@ -16,3 +16,9 @@ go run . -day 1 -part 1 -input inputs/example.txt
 ```
 
 Git ignores `inputs/*.txt`.
+
+## Day 6 visualization
+
+With Graphviz installed, run `go run . -day 6 -svg day06.svg` to draw the wires and highlight the center light in gold. Omit `-svg` to print the answer without Graphviz.
+
+Run `go run . -day 6 -part 2 -svg day06-part2.svg` for the oriented grid. Reference lights are green and light 2026 is gold. X increases to the right and Y increases downward.
